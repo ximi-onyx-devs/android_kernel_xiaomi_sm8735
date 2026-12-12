@@ -44,7 +44,7 @@ KBUILD_AFLAGS	+= $(compat_vdso)
 KBUILD_CFLAGS	+= $(call cc-option,-mabi=lp64)
 KBUILD_AFLAGS	+= $(call cc-option,-mabi=lp64)
 
-KBUILD_CFLAGS	+= $(call cc-option,-march=armv9.2-a)
+KBUILD_CFLAGS	+= $(call cc-option,-march=armv9.2-a) $(call cc-option,-mtune=cortex-a720)
 
 # Avoid generating .eh_frame* sections.
 ifneq ($(CONFIG_UNWIND_TABLES),y)
